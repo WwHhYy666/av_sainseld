@@ -41,7 +41,7 @@ Related project notes:
 
 ## How It Works
 
-4-channel audio (tetrahedral mic array) is upsampled by [**UpLAM**](https://ccrma.stanford.edu/~iran/papers/Roman_et_al_WASPAA_2025.pdf) — a self-supervised complex-valued deep back-projection network — into a 9-band equirectangular acoustic feature map. These 9 channels are concatenated with the 3 RGB channels to form a 12-channel input tensor, which is processed by `EnergyInstanceModel` — a modified Mask R-CNN whose mask head is replaced by three sub-networks predicting:
+4-channel audio (tetrahedral mic array) is upsampled by [**UpLAM**](https://ccrma.stanford.edu/~iran/papers/Roman_et_al_WASPAA_2025.pdf) — a self-supervised complex-valued deep back-projection network — into a 9-band equirectangular acoustic feature map. Each sample is a 12-channel tensor: 3 RGB channels plus 9 acoustic channels. `EnergyInstanceModel` splits this tensor into an RGB Mask R-CNN stream and an acoustic FPN stream, then fuses them through FPN-level and ROI-level cross-modal blocks. Its task heads predict:
 
 1. **Energy masks** — 28×28 per-instance acoustic energy grids (sparsified to top-K peaks at export)
 2. **Full-image energy maps** — global 360×180 energy fields
@@ -49,8 +49,7 @@ Related project notes:
 
 A frame-level `InstanceTracker` links detections across time via IoU-constrained Hungarian assignment, applies score decay during coasting, and suppresses short-lived spurious tracks.
 
-* **Audio-only mode** (Track A): RGB channels are zeroed; only acoustic features are used.
-* **Audiovisual mode** (Track B): RGB and acoustic channels are used jointly.
+The packaged v14 entrypoints are audiovisual: RGB frames and acoustic features are both loaded and used. There is no maintained `--audio_only` training or inference switch in the current code.
 
 ---
 
@@ -184,7 +183,6 @@ python train.py --exp_name my_run
 | `--num_classes` | `14` | 13 sound classes + background |
 | `--batch_size` | `4` | Sequences per batch |
 | `--num_workers` | auto | DataLoader workers (capped at 16, 1 core reserved) |
-| `--audio_only` | `False` | Zero out RGB channels (Track A mode) |
 
 Checkpoints are saved to `experiments/<exp_name>/energy_seg_best.pth` whenever validation loss improves. Training logs are written to `experiments/<exp_name>/train.log`.
 

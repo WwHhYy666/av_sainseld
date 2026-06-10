@@ -20,4 +20,4 @@ export DCASE2026_MIC_BASE="${ACS_ROOT}/eigen_dev"
 export DCASE2026_INIT_CHECKPOINT="${DCASE2026_INIT_CHECKPOINT:-${AV_SAI_SELD_ROOT}/experiments/formal_v12_v11best_guarded_energy_20260605_001004_v12_v11best_guarded_g3_b1/energy_seg_best.pth}"
 export DCASE2026_RUN_STAMP="${DCASE2026_RUN_STAMP:-$(date +%Y%m%d_%H%M%S)_v14_weak_water_bell_g${CUDA_VISIBLE_DEVICES//,/}_b1_repro}"
 
-exec bash "${AV_SAI_SELD_ROOT}/launch_v14_weakclass_expert_20260605.sh"
+exec bash "${AV_SAI_SELD_ROOT}/history/run_scripts/launch_v14_weakclass_expert_20260605.sh"

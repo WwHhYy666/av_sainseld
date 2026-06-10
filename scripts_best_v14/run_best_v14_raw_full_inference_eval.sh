@@ -26,4 +26,4 @@ export DCASE2026_FULLTEST_BATCH_SIZE="${DCASE2026_FULLTEST_BATCH_SIZE:-1}"
 export DCASE2026_FULLTEST_NUM_WORKERS="${DCASE2026_FULLTEST_NUM_WORKERS:-0}"
 export DCASE2026_FULLTEST_EVAL_WORKERS="${DCASE2026_FULLTEST_EVAL_WORKERS:-8}"
 
-exec bash "${AV_SAI_SELD_ROOT}/run_fair_v11_anchor_full_eval_parallel_20260604.sh"
+exec bash "${AV_SAI_SELD_ROOT}/history/run_scripts/run_fair_v11_anchor_full_eval_parallel_20260604.sh"
