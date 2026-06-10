@@ -1,0 +1,219 @@
+{
+  "macro_mAP": 0.19513530345866456,
+  "macro_AP50": 0.2527092404663563,
+  "macro_AP75": 0.013945474836509675,
+  "macro_pearson_r": 0.6839451094040646,
+  "micro_mAP": 0.2427917953270177,
+  "micro_AP50": 0.3283463418483734,
+  "micro_AP75": 0.006453316193073988,
+  "micro_pearson_r": 0.6930814209598735,
+  "micro_pearson_n": 8120,
+  "macro_AP_per_thr": [
+    0.31875119507312777,
+    0.2527092404663563,
+    0.013945474836509675
+  ],
+  "micro_AP_per_thr": [
+    0.3935757279396057,
+    0.3283463418483734,
+    0.006453316193073988
+  ],
+  "iou_thresholds": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "breakdown_thresholds": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "per_class": {
+    "Female speech": {
+      "n_gt": 2916,
+      "n_det": 1302,
+      "AP50": 0.21803052723407745,
+      "AP75": 0.06007101386785507,
+      "mAP": 0.17622002214193344,
+      "AP_per_thr": [
+        0.2505585253238678,
+        0.21803052723407745,
+        0.06007101386785507
+      ],
+      "pearson_r": 0.821352020200455,
+      "pearson_n": 921
+    },
+    "Male speech": {
+      "n_gt": 7678,
+      "n_det": 11043,
+      "AP50": 0.4284443259239197,
+      "AP75": 0.0029741846956312656,
+      "mAP": 0.3179251658730209,
+      "AP_per_thr": [
+        0.5223569869995117,
+        0.4284443259239197,
+        0.0029741846956312656
+      ],
+      "pearson_r": 0.6654670892724445,
+      "pearson_n": 5707
+    },
+    "Clapping": {
+      "n_gt": 99,
+      "n_det": 0,
+      "AP50": null,
+      "AP75": null,
+      "mAP": null,
+      "AP_per_thr": [
+        null,
+        null,
+        null
+      ],
+      "pearson_r": null,
+      "pearson_n": 0
+    },
+    "Telephone": {
+      "n_gt": 221,
+      "n_det": 0,
+      "AP50": null,
+      "AP75": null,
+      "mAP": null,
+      "AP_per_thr": [
+        null,
+        null,
+        null
+      ],
+      "pearson_r": null,
+      "pearson_n": 0
+    },
+    "Laughter": {
+      "n_gt": 201,
+      "n_det": 0,
+      "AP50": null,
+      "AP75": null,
+      "mAP": null,
+      "AP_per_thr": [
+        null,
+        null,
+        null
+      ],
+      "pearson_r": null,
+      "pearson_n": 0
+    },
+    "Domestic sounds": {
+      "n_gt": 1668,
+      "n_det": 790,
+      "AP50": 0.3058890402317047,
+      "AP75": 0.0009237075573764741,
+      "mAP": 0.24274513604662692,
+      "AP_per_thr": [
+        0.42142266035079956,
+        0.3058890402317047,
+        0.0009237075573764741
+      ],
+      "pearson_r": 0.6425691423670923,
+      "pearson_n": 769
+    },
+    "Walk / footsteps": {
+      "n_gt": 61,
+      "n_det": 60,
+      "AP50": 0.05576338246464729,
+      "AP75": 0.0,
+      "mAP": 0.06302603210012118,
+      "AP_per_thr": [
+        0.13331471383571625,
+        0.05576338246464729,
+        0.0
+      ],
+      "pearson_r": 0.4788319076435826,
+      "pearson_n": 22
+    },
+    "Door open/close": {
+      "n_gt": 0,
+      "n_det": 0,
+      "AP50": null,
+      "AP75": null,
+      "mAP": null,
+      "AP_per_thr": [
+        null,
+        null,
+        null
+      ],
+      "pearson_r": null,
+      "pearson_n": 0
+    },
+    "Music": {
+      "n_gt": 2600,
+      "n_det": 731,
+      "AP50": 0.25541892647743225,
+      "AP75": 0.005758468061685562,
+      "mAP": 0.1757601611316204,
+      "AP_per_thr": [
+        0.2661030888557434,
+        0.25541892647743225,
+        0.005758468061685562
+      ],
+      "pearson_r": 0.8115053875367491,
+      "pearson_n": 701
+    },
+    "Musical instrument": {
+      "n_gt": 0,
+      "n_det": 521,
+      "AP50": null,
+      "AP75": null,
+      "mAP": null,
+      "AP_per_thr": [
+        null,
+        null,
+        null
+      ],
+      "pearson_r": null,
+      "pearson_n": 0
+    },
+    "Water tap": {
+      "n_gt": 0,
+      "n_det": 0,
+      "AP50": null,
+      "AP75": null,
+      "mAP": null,
+      "AP_per_thr": [
+        null,
+        null,
+        null
+      ],
+      "pearson_r": null,
+      "pearson_n": 0
+    },
+    "Bell": {
+      "n_gt": 0,
+      "n_det": 0,
+      "AP50": null,
+      "AP75": null,
+      "mAP": null,
+      "AP_per_thr": [
+        null,
+        null,
+        null
+      ],
+      "pearson_r": null,
+      "pearson_n": 0
+    },
+    "Knock": {
+      "n_gt": 0,
+      "n_det": 0,
+      "AP50": null,
+      "AP75": null,
+      "mAP": null,
+      "AP_per_thr": [
+        null,
+        null,
+        null
+      ],
+      "pearson_r": null,
+      "pearson_n": 0
+    }
+  },
+  "mask_ap": 0.19513530345866456,
+  "mask_ap50": 0.2527092404663563,
+  "pearson_r": 0.6839451094040646,
+  "distance_mape": NaN
+}

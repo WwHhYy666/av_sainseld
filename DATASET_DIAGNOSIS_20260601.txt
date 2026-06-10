@@ -1,0 +1,142 @@
+
+[label_split_counts]
+dev-test-sony	30
+dev-test-tau	48
+dev-train-sony_acs1	40
+dev-train-sony_acs2	40
+dev-train-sony_acs3	40
+dev-train-sony_acs4	40
+dev-train-sony_acs5	40
+dev-train-sony_acs6	40
+dev-train-sony_acs7	40
+dev-train-sony_acs8	40
+dev-train-tau_acs1	50
+dev-train-tau_acs2	50
+dev-train-tau_acs3	50
+dev-train-tau_acs4	50
+dev-train-tau_acs5	50
+dev-train-tau_acs6	50
+dev-train-tau_acs7	50
+dev-train-tau_acs8	50
+
+[label_rooms]
+dev-test-sony	23:14, 24:16
+dev-test-tau	2:6, 8:9, 10:9, 15:10, 16:14
+dev-train-sony_acs1	21:29, 22:11
+dev-train-sony_acs2	21:29, 22:11
+dev-train-sony_acs3	21:29, 22:11
+dev-train-sony_acs4	21:29, 22:11
+dev-train-sony_acs5	21:29, 22:11
+dev-train-sony_acs6	21:29, 22:11
+dev-train-sony_acs7	21:29, 22:11
+dev-train-sony_acs8	21:29, 22:11
+dev-train-tau_acs1	4:6, 6:7, 7:6, 9:8, 12:10, 13:9, 14:4
+dev-train-tau_acs2	4:6, 6:7, 7:6, 9:8, 12:10, 13:9, 14:4
+dev-train-tau_acs3	4:6, 6:7, 7:6, 9:8, 12:10, 13:9, 14:4
+dev-train-tau_acs4	4:6, 6:7, 7:6, 9:8, 12:10, 13:9, 14:4
+dev-train-tau_acs5	4:6, 6:7, 7:6, 9:8, 12:10, 13:9, 14:4
+dev-train-tau_acs6	4:6, 6:7, 7:6, 9:8, 12:10, 13:9, 14:4
+dev-train-tau_acs7	4:6, 6:7, 7:6, 9:8, 12:10, 13:9, 14:4
+dev-train-tau_acs8	4:6, 6:7, 7:6, 9:8, 12:10, 13:9, 14:4
+
+[missing_frame_sequences]
+dev-train-sony_acs1	12	fold3_room21_mix001, fold3_room21_mix002, fold3_room21_mix003, fold3_room21_mix004, fold3_room21_mix005, fold3_room21_mix006, fold3_room21_mix007, fold3_room21_mix008, fold3_room21_mix009, fold3_room21_mix010, fold3_room21_mix011, fold3_room21_mix012
+dev-train-sony_acs2	12	fold3_room21_mix001, fold3_room21_mix002, fold3_room21_mix003, fold3_room21_mix004, fold3_room21_mix005, fold3_room21_mix006, fold3_room21_mix007, fold3_room21_mix008, fold3_room21_mix009, fold3_room21_mix010, fold3_room21_mix011, fold3_room21_mix012
+dev-train-sony_acs3	12	fold3_room21_mix001, fold3_room21_mix002, fold3_room21_mix003, fold3_room21_mix004, fold3_room21_mix005, fold3_room21_mix006, fold3_room21_mix007, fold3_room21_mix008, fold3_room21_mix009, fold3_room21_mix010, fold3_room21_mix011, fold3_room21_mix012
+dev-train-sony_acs4	12	fold3_room21_mix001, fold3_room21_mix002, fold3_room21_mix003, fold3_room21_mix004, fold3_room21_mix005, fold3_room21_mix006, fold3_room21_mix007, fold3_room21_mix008, fold3_room21_mix009, fold3_room21_mix010, fold3_room21_mix011, fold3_room21_mix012
+dev-train-sony_acs5	12	fold3_room21_mix001, fold3_room21_mix002, fold3_room21_mix003, fold3_room21_mix004, fold3_room21_mix005, fold3_room21_mix006, fold3_room21_mix007, fold3_room21_mix008, fold3_room21_mix009, fold3_room21_mix010, fold3_room21_mix011, fold3_room21_mix012
+dev-train-sony_acs6	12	fold3_room21_mix001, fold3_room21_mix002, fold3_room21_mix003, fold3_room21_mix004, fold3_room21_mix005, fold3_room21_mix006, fold3_room21_mix007, fold3_room21_mix008, fold3_room21_mix009, fold3_room21_mix010, fold3_room21_mix011, fold3_room21_mix012
+dev-train-sony_acs7	12	fold3_room21_mix001, fold3_room21_mix002, fold3_room21_mix003, fold3_room21_mix004, fold3_room21_mix005, fold3_room21_mix006, fold3_room21_mix007, fold3_room21_mix008, fold3_room21_mix009, fold3_room21_mix010, fold3_room21_mix011, fold3_room21_mix012
+dev-train-sony_acs8	12	fold3_room21_mix001, fold3_room21_mix002, fold3_room21_mix003, fold3_room21_mix004, fold3_room21_mix005, fold3_room21_mix006, fold3_room21_mix007, fold3_room21_mix008, fold3_room21_mix009, fold3_room21_mix010, fold3_room21_mix011, fold3_room21_mix012
+TOTAL	96
+
+[frame_storage]
+frames_base	 /home/yishuoyang/dataset/decase_challenge/STAIRS26_ACS_20260426/frames_dev
+regular_files_no_follow	 0
+symlink_entries	 702
+broken_symlink_entries	 0
+files_following_symlinks	 1219584
+
+[db]	/data/yishuoyang/av_seld_dataset_cache/dcase2026_task3_acs_iou_top100_fast_20260506/annotations_05ff73dbd56a4fe2.db
+seq_count	624
+frame_count	1103656
+frame_class_pairs	1342080
+
+[db_split_counts]
+dev-train-sony_acs1	28
+dev-train-sony_acs2	28
+dev-train-sony_acs3	28
+dev-train-sony_acs4	28
+dev-train-sony_acs5	28
+dev-train-sony_acs6	28
+dev-train-sony_acs7	28
+dev-train-sony_acs8	28
+dev-train-tau_acs1	50
+dev-train-tau_acs2	50
+dev-train-tau_acs3	50
+dev-train-tau_acs4	50
+dev-train-tau_acs5	50
+dev-train-tau_acs6	50
+dev-train-tau_acs7	50
+dev-train-tau_acs8	50
+
+[db_room_counts]
+4	48
+6	56
+7	48
+9	64
+12	80
+13	72
+14	32
+21	136
+22	88
+
+[class_counts]
+id	name	count	percent
+0	Female speech	365528	27.2359
+1	Male speech	355976	26.5242
+2	Clapping	7016	0.5228
+3	Telephone	12016	0.8953
+4	Laughter	36896	2.7492
+5	Domestic sounds	220520	16.4312
+6	Walk / footsteps	23904	1.7811
+7	Door open/close	6872	0.5120
+8	Music	272520	20.3058
+9	Musical instrument	32520	2.4231
+10	Water tap	6744	0.5025
+11	Bell	1112	0.0829
+12	Knock	456	0.0340
+
+[db]	/data/yishuoyang/av_seld_dataset_cache/dcase2026_task3_acs_iou_top100_fast_20260506/annotations_45d93630b2c5c8c0.db
+seq_count	78
+frame_count	115931
+frame_class_pairs	153660
+
+[db_split_counts]
+dev-test-sony	30
+dev-test-tau	48
+
+[db_room_counts]
+2	6
+8	9
+10	9
+15	10
+16	14
+23	14
+24	16
+
+[class_counts]
+id	name	count	percent
+0	Female speech	27070	17.6168
+1	Male speech	38297	24.9232
+2	Clapping	693	0.4510
+3	Telephone	865	0.5629
+4	Laughter	3852	2.5068
+5	Domestic sounds	16159	10.5161
+6	Walk / footsteps	4315	2.8081
+7	Door open/close	501	0.3260
+8	Music	31921	20.7738
+9	Musical instrument	25382	16.5183
+10	Water tap	3485	2.2680
+11	Bell	1026	0.6677
+12	Knock	94	0.0612

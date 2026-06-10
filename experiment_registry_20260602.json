@@ -1,0 +1,52 @@
+{
+  "entries": [
+    {
+      "name": "baseline0420_hull_full",
+      "protocol": "fair",
+      "pred_dir": "/home/yishuoyang/AV-SELD/DCASE2026_Task3_SAISELD_baseline/experiments/postprocess_hull_full_20260522_220318_baseline0420_gpu0_b1_gpuac/preds_test_hull",
+      "notes": "Old full-hull baseline directory from 2026-06-01 author-evaluator check."
+    },
+    {
+      "name": "v5b_hull_full",
+      "protocol": "fair",
+      "pred_dir": "/home/yishuoyang/AV-SELD/DCASE2026_Task3_SAISELD_baseline/experiments/postprocess_hull_full_20260522_183903/v5b/preds_test_hull",
+      "notes": "Old full-hull v5b directory."
+    },
+    {
+      "name": "v7h_hull_full",
+      "protocol": "fair",
+      "pred_dir": "/home/yishuoyang/AV-SELD/DCASE2026_Task3_SAISELD_baseline/experiments/v7h_full_test_hull_b1_20260522_191101/preds_test_hull",
+      "notes": "Old full-hull v7h directory."
+    },
+    {
+      "name": "v7m_hull_full",
+      "protocol": "fair",
+      "pred_dir": "/home/yishuoyang/AV-SELD/DCASE2026_Task3_SAISELD_baseline/experiments/postprocess_hull_full_20260529_015259_v7m_continue20_best_roi_rel020_gpu0_b1/preds_test_hull",
+      "notes": "Old full-hull v7m directory."
+    },
+    {
+      "name": "baseline0420_sweepbest_loose_noclass8",
+      "protocol": "fair",
+      "pred_dir": "/home/yishuoyang/AV-SELD/DCASE2026_Task3_SAISELD_baseline/experiments/postprocess_gatecap_sweep_20260525_1208/baseline0420/hull_k100_rel0p15_pad0_loose_noclass8/preds",
+      "notes": "5-file sweep subset, not full dev/test; previously high sample/sweep result, rechecked as effectively zero under author529 full eval."
+    },
+    {
+      "name": "v5b_sweepbest_open_tight6",
+      "protocol": "fair",
+      "pred_dir": "/home/yishuoyang/AV-SELD/DCASE2026_Task3_SAISELD_baseline/experiments/postprocess_gatecap_sweep_20260525_1208/v5b/hull_k100_rel0p15_pad0_open_tight6/preds",
+      "notes": "5-file sweep subset, not full dev/test; previously high sample/sweep result, rechecked as effectively zero under author529 full eval."
+    },
+    {
+      "name": "v7h_sweepbest_open_tight6",
+      "protocol": "fair",
+      "pred_dir": "/home/yishuoyang/AV-SELD/DCASE2026_Task3_SAISELD_baseline/experiments/postprocess_gatecap_sweep_20260525_1208/v7h/hull_k100_rel0p20_pad1_open_tight6/preds",
+      "notes": "5-file sweep subset, not full dev/test; previously high sample/sweep result, rechecked as effectively zero under author529 full eval."
+    },
+    {
+      "name": "v10_epoch2_full_nogate",
+      "protocol": "final-style",
+      "pred_dir": "/home/yishuoyang/AV-SELD/DCASE2026_Task3_SAISELD_baseline/experiments/official_eval_v10_alldev_epoch2_full_20260602_nogate/preds_test_hull",
+      "notes": "All-dev v10 directory; currently 0 prediction files, not evaluable yet; final-style only."
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+foa_dev/dev-train-sony/fold3_room21_mix013.wav
+foa_dev/dev-train-sony/fold3_room21_mix014.wav
